@@ -1,6 +1,8 @@
-# UI Acceptance Skills
+# 上线前走查
 
-上线前 UI 验收 skill pack，覆盖从完整流程编排到专项验收的闭环。
+让 Skill 和 Agent 操作真实页面，验证实现是否符合 PRD、视觉和交互方案。
+
+本 pack 聚焦真实页面上的实现验收，覆盖代码、视觉、交互、状态和修复后复验。
 
 ## Included Skills
 
