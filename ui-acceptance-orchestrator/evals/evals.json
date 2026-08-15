@@ -1,0 +1,23 @@
+{
+  "skill_name": "ui-acceptance-orchestrator",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "这次想完整跑一遍设计走查，先 checklist，再查源码、视觉、交互、状态，最后给我汇总并告诉我怎么复验。",
+      "expected_output": "输出一条清晰的编排流程，说明每一阶段该调用什么 skill，以及最终如何汇总和复验。",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "帮我推进这个页面的 UI 验收闭环，问题出来后先汇总报告，修完再重跑。",
+      "expected_output": "体现流程调度能力，能说明报告和复验都属于编排职责。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我已经有 Figma、源码和研发地址了，直接按完整流程串起来，不要只做单项检查。",
+      "expected_output": "识别为完整编排任务，而不是单一视觉或源码检查任务。",
+      "files": []
+    }
+  ]
+}

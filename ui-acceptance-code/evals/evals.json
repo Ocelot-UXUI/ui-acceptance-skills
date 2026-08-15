@@ -1,0 +1,23 @@
+{
+  "skill_name": "ui-acceptance-code",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "帮我做这页的代码层 UI 验收，重点看文案、组件、token 和硬编码，源码在 src/pages/equipment，研发地址是 https://example.com/equipment",
+      "expected_output": "输出一份代码层 UI 验收报告，能指出文案、组件、token、硬编码相关问题，并给出源码证据和分级结论。",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "页面截图看起来差不多，但我怀疑按钮是 div + onClick，帮我只查实现方式，不要只看视觉。",
+      "expected_output": "聚焦源码实现方式，判断是否误用组件或硬编码，而不是退化成纯视觉对比。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Figma 的按钮文案改了，我想确认代码里是不是还在用旧 copy，顺便看看有没有临时覆盖样式。",
+      "expected_output": "检查 copy 一致性和样式覆盖问题，输出带证据的结构化结论。",
+      "files": []
+    }
+  ]
+}
